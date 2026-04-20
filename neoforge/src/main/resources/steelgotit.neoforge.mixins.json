@@ -1,12 +1,9 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "net.darkhax.steelgotit.common.mixin",
-  "refmap": "steelgotit.refmap.json",
+  "package": "net.darkhax.steelgotit.neoforge.mixin",
   "compatibilityLevel": "JAVA_17",
-  "mixins": [
-    "entity.MixinCreeper"
-  ],
+  "mixins": [],
   "client": [],
   "server": [],
   "injectors": {

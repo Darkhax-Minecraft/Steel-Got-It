@@ -1,0 +1,23 @@
+{
+  "mod": {
+    "name": "SteelGotIt",
+    "group": "net.darkhax.steelgotit",
+    "authors": [
+      "Darkhax"
+    ],
+    "id": "steelgotit",
+    "license": "LGPL V2.1",
+    "description": "Fixes MC-264285, a bug that resulted in Creepers completely consuming unbreakable interaction items like flint and steel.",
+    "repo": "https://github.com/Darkhax-Minecraft/Steel-Got-It",
+    "client": false
+  },
+  "curseforge": {
+    "slug": "steel-got-it",
+    "id": "1175138"
+  },
+  "modrinth": {
+    "slug": "steel-got-it",
+    "id": "n5kT0VAZ"
+  },
+  "dependencies": []
+}

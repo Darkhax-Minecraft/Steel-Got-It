@@ -1,46 +1,44 @@
 {
   "schemaVersion": 1,
-  "id": "${mod_id}",
-  "version": "${version}",
-  "name": "${mod_name}",
-  "description": "${mod_description}",
+  "id": "steelgotit",
+  "version": "26.1.2.0",
+  "name": "SteelGotIt",
+  "description": "Fixes MC-264285, a bug that resulted in Creepers completely consuming unbreakable interaction items like flint and steel.",
   "authors": [
-    "${mod_author}"
+    "Darkhax"
   ],
   "contributors": [
     "This project is made possible with Patreon support from players like you. Thank you!",
-    "${mod_supporters}"
+    "lothrazar, techsquirrel, Keyana , Darkosto, Tobias Ward, noobanidus"
   ],
   "contact": {
-    "homepage": "${mod_homepage}",
-    "sources": "${mod_source}",
-    "issues": "${mod_issues}"
+    "sources": "https://github.com/Darkhax-Minecraft/Steel-Got-It",
+    "issues": "https://github.com/Darkhax-Minecraft/Steel-Got-It/issues",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/steel-got-it"
   },
-  "icon": "assets/${mod_id}/textures/logo.png",
-  "license": "${mod_license}",
-  "environment": "client",
+  "license": "LGPL V2.1",
+  "icon": "logo_steelgotit.png",
+  "environment": "*",
   "entrypoints": {
     "main": [
-      "net.darkhax.steelgotit.fabric.FabricMod"
+      "net.darkhax.steelgotit.fabric.SteelGotItFabric"
     ]
   },
   "mixins": [
-    "${mod_id}.mixins.json",
-    "${mod_id}.fabric.mixins.json"
+    "steelgotit.common.mixins.json",
+    "steelgotit.fabric.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.14.21",
-    "fabric": "*",
-    "minecraft": "1.20.1",
-    "java": ">=17"
+    "fabricloader": ">=0.18.6",
+    "fabric-api": "*",
+    "minecraft": ">=26.1",
+    "java": ">=25"
   },
   "custom": {
     "modmenu": {
       "links": {
-        "modmenu.twitter": "${mod_twitter}",
-        "modmenu.discord": "${mod_discord}",
-        "modmenu.curseforge": "${mod_homepage}",
-        "modmenu.patreon": "${patreon.campaignUrlTracked}"
+        "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/steel-got-it",
+        "modmenu.modrinth": "https://modrinth.com/mod/steel-got-it"
       }
     }
   }
