@@ -4,13 +4,12 @@ issueTrackerURL = "https://github.com/Darkhax-Minecraft/Steel-Got-It/issues"
 
 [[mods]]
 modId = "steelgotit"
-version = "26.2.0.0"
+version = "26.3.0.0"
 displayName = "SteelGotIt"
-updateJSONURL = "https://updates.blamejared.com/get?n=steelgotit&gv=26.2&ml=neoforge"
+updateJSONURL = "https://updates.blamejared.com/get?n=steelgotit&gv=26.3&ml=neoforge"
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/steel-got-it"
-logoFile = "logo_steelgotit.png"
-logoBlur = false
-credits = "This project is made possible with Patreon support from players like you. Thank you! lothrazar, techsquirrel, Keyana , Darkosto, Tobias Ward, noobanidus"
+iconFile = "logo_steelgotit.png"
+credits = "This project is made possible with Patreon support from players like you. Thank you! lothrazar, techsquirrel, Tobias Ward, noobanidus"
 authors = "Darkhax"
 description = "Fixes MC-264285, a bug that resulted in Creepers completely consuming unbreakable interaction items like flint and steel."
 
@@ -23,14 +22,14 @@ config = "steelgotit.neoforge.mixins.json"
 [[dependencies.steelgotit]]
 modId = "minecraft"
 type = "required"
-versionRange = "26.2"
+versionRange = "26.3"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.steelgotit]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.2.0.1-beta,)"
+versionRange = "[26.3.0.16-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
